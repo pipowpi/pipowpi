@@ -68,13 +68,22 @@ Working through Andrej Karpathy's *Neural Networks: Zero to Hero*, rebuilding ea
 
 ---
 
-## 🧰 Toolbox
+## 🧰 How my toolbox fits together
 
-**Infrastructure** · `Kubernetes` `KubeVirt` `VFIO` `QEMU/KVM` `Docker` `Terraform` `Ansible` `AWS` `GCP` `Azure`<br>
-**CI/CD and observability** · `GitHub Actions` `Jenkins` `Azure DevOps` `Prometheus` `Grafana` `ELK`<br>
-**ML and vision** · `PyTorch` `ONNX Runtime` `Databricks` `Airflow` `MLflow` `DVC`<br>
-**Languages and frameworks** · `Python` `C++` `SystemVerilog` `Bash` `SQL` `Node.js` `FastAPI`<br>
-**Security** · `STRIDE` `Kubernetes network policies` `RBAC` `JWT`
+```mermaid
+flowchart LR
+  A["✍️ <b>Write</b><br/>Python · C++<br/>SystemVerilog<br/>Bash · SQL"]
+  subgraph SEC["🔒 secured with threat modeling and RBAC"]
+    direction LR
+    B["🧪 <b>Build and test</b><br/>GitHub Actions<br/>Jenkins · Azure DevOps<br/>Playwright"]
+    C["☸️ <b>Run</b><br/>Kubernetes · KubeVirt<br/>Docker · Terraform<br/>AWS · GCP · Azure"]
+  end
+  D["🧠 <b>Train and serve</b><br/>PyTorch · ONNX Runtime<br/>FastAPI · MLflow<br/>DVC · Airflow"]
+  E["📈 <b>Watch</b><br/>Prometheus<br/>Grafana · ELK"]
+  A --> B --> C --> D --> E
+```
+
+🔭 **Building with now:** `PyTorch3D` `MediaPipe` `MLX` `vision-language models`
 
 ---
 
