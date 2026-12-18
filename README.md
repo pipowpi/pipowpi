@@ -71,19 +71,24 @@ Working through Andrej Karpathy's *Neural Networks: Zero to Hero*, rebuilding ea
 ## 🧰 How my toolbox fits together
 
 ```mermaid
-flowchart LR
-  A["✍️ <b>Write</b><br/>Python · C++<br/>SystemVerilog<br/>Bash · SQL"]
-  subgraph SEC["🔒 secured with threat modeling and RBAC"]
+flowchart TB
+  subgraph SHIP["🚢 Ship software, securely"]
     direction LR
-    B["🧪 <b>Build and test</b><br/>GitHub Actions<br/>Jenkins · Azure DevOps<br/>Playwright"]
-    C["☸️ <b>Run</b><br/>Kubernetes · KubeVirt<br/>Docker · Terraform<br/>AWS · GCP · Azure"]
+    A["✍️ <b>Write</b><br/>Python · C++<br/>SystemVerilog<br/>Bash · SQL"]
+    B["🧪 <b>Test</b><br/>GitHub Actions<br/>Jenkins<br/>Playwright"]
+    C["☸️ <b>Run</b><br/>Kubernetes<br/>Docker · Terraform<br/>AWS · GCP · Azure"]
+    W["📈 <b>Watch</b><br/>Prometheus<br/>Grafana · ELK"]
+    A --> B --> C --> W
   end
-  D["🧠 <b>Train and serve</b><br/>PyTorch · ONNX Runtime<br/>FastAPI · MLflow<br/>DVC · Airflow"]
-  E["📈 <b>Watch</b><br/>Prometheus<br/>Grafana · ELK"]
-  A --> B --> C --> D --> E
+  subgraph AI["🧠 Ship models and AI"]
+    direction LR
+    T["🏋️ <b>Train</b><br/>PyTorch<br/>PyTorch3D<br/>MLflow · DVC"]
+    S["⚡ <b>Serve</b><br/>FastAPI<br/>ONNX Runtime<br/>Airflow"]
+    L["🤖 <b>Build with AI</b><br/>LLM APIs<br/>agentic pipelines<br/>local VLMs · MLX"]
+    T --> S --> L
+  end
+  SHIP --> AI
 ```
-
-🔭 **Building with now:** `PyTorch3D` `MediaPipe` `MLX` `vision-language models`
 
 ---
 
