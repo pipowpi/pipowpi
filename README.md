@@ -43,11 +43,17 @@ Four years on one MLOps platform, growing from software engineer to its core arc
 
 | Project | What it is | Stack | Status |
 | --- | --- | --- | --- |
-| [**3D head reconstruction**](https://pipowpi.github.io/projects/#head-reconstruction) | Replacing the FLAME head model in SMIRK with GNM, a denser model with 383 region-grouped expression controls, then fine-tuning on FEED | PyTorch | 🟢 4 of 7 milestones |
-| [**RISC-V CPU**](https://pipowpi.github.io/projects/#riscv) | A RISC-V processor for my graduate computer architecture course | SystemVerilog | 🟢 In progress |
-| [**VLM course project**](https://pipowpi.github.io/projects/#vlm) | An applied project for my graduate vision-language models course | PyTorch | 🟢 In progress |
+| [**Multimodal AI Lecture Scribe**](https://pipowpi.github.io/projects/#lecture-scribe) | Turns a recorded lecture into notes by combining transcription, whiteboard extraction and note synthesis, all running locally on a 32 GB Mac | Python, MLX, local VLMs | 🟢 In progress |
 | [**My cats' way of life**](https://pipowpi.github.io/projects/#my-cats-way-of-life) | A home camera, object tracking and a local VLM that keep a daily diary of what my cats get up to, all running locally | Python, computer vision, local VLMs | 🟡 Planned |
 | [**pipowpi.github.io**](https://github.com/pipowpi/pipowpi.github.io) | My portfolio: React rendered to static HTML, with accessibility, speed and visual checks in CI and a resume compiled from LaTeX on every push | React, Tailwind, Playwright, LaTeX | ✅ Live |
+
+## ✅ Recently finished
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [**Real-time 3D face reconstruction**](https://pipowpi.github.io/projects/#head-reconstruction) | Replaced FLAME with Google's GNM inside SMIRK and trained a feed-forward encoder in two stages. 3D contact and Laplacian losses fixed uneven lips without flattening expressions, and inference stays real time | PyTorch, PyTorch3D, MediaPipe |
+| [**RISC-V CPU**](https://pipowpi.github.io/projects/#riscv) | A 64-bit, 2-wide superscalar RV64IMA processor with Sv48 virtual memory and caches, running compiled C programs in simulation | SystemVerilog, Verilator |
+| [**ShowMe-Bench**](https://pipowpi.github.io/projects/#vlm) | A benchmark for multi-image grounding and abstention in vision-language models, built with two teammates. I built the dataset: 400 requests across 100 product families | Python, VLMs |
 
 <details>
 <summary>📚 <b>Learning in public</b></summary>
