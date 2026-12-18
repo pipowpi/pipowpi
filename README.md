@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Gopi 👋</h1>
-<p align="center"><b>Systems and infrastructure engineer</b> · MS in Computer Science at Stony Brook University (computer vision, VLMs)</p>
+<p align="center"><b>Software and systems engineer</b> · MS in Computer Science at Stony Brook University (computer vision, VLMs)</p>
 
 <p align="center">
   <a href="https://pipowpi.github.io"><img src="https://img.shields.io/badge/Portfolio-pipowpi.github.io-FFB224?style=flat-square" alt="Portfolio"></a>
@@ -8,7 +8,7 @@
   <a href="mailto:pi.kanugula@gmail.com"><img src="https://img.shields.io/badge/Email-pi.kanugula%40gmail.com-FF6B57?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-I build the systems that help teams develop, test and ship software. For eight years that meant CI/CD pipelines, Kubernetes clusters, GPU virtualization and MLOps platforms, first at Abzooba and then at NVIDIA. I'm now back at school for an MS, studying the models that this kind of infrastructure serves.
+I've spent eight years building software and ML systems, and now I'm going deeper into the intelligence behind them. I design and build applications and the platforms behind them, and when something breaks, I trace the fault through every layer, from the application code and the database to the operating system and the cluster. At Stony Brook I'm studying vision-language models, and building LLM agents on the side.
 
 > 🎓 **Now:** MS in Computer Science at Stony Brook University, graduating May 2027<br>
 > 💼 **Next:** open to systems, infrastructure and applied AI roles from June 2027
@@ -21,19 +21,11 @@ My industry work lives in private repositories, so here is the short version.
 
 ### ⚡ NVIDIA · RTX CI for PyTorch on Windows · 2025 - 2026
 
-PyTorch had no CI that tested its Windows builds on RTX GPUs. I designed and built one. Each job runs in a fresh Windows VM inside a Kubernetes pod on our own bare-metal machines, with a physical RTX GPU passed through to it using VFIO and KubeVirt. Runners pull their jobs from a job query service I wrote as an alternative to GitHub's Actions Runner Controller, so the GPU cluster never has to accept an inbound connection.
+PyTorch had no CI that tested its Windows builds on GPUs. I designed and built one: Windows VMs with dedicated GPUs, created on demand on Kubernetes, fed by a pull-based job service I wrote as an alternative to GitHub's Actions Runner Controller.
 
-```text
- GitHub Actions ──► job query service ◄── runner pod      (outbound connections only)
-                     (gateway screens          │
-                      every job)               ▼
-                                  fresh Windows VM + RTX GPU
-                                  (KubeVirt, VFIO, custom QEMU image)
-```
-
-- 🪟 Brought the same CI to NVIDIA's then-unreleased **Windows on ARM** platform, working with PyTorch core developers on cross-compilation
+- 🖥️ Built PyTorch CI support for **NVIDIA DGX Spark**
 - 🔁 Redesigned the core service for PyTorch's move to **out-of-tree CI**, without pipeline downtime
-- 🛡️ Led a **STRIDE threat analysis** that shaped the cluster's network policies and a pre-execution security gateway
+- 🛡️ Led a **STRIDE threat analysis** of the CI system
 
 ### 🧩 Abzooba · Xpresso.ai MLOps platform · 2020 - 2024
 
@@ -54,7 +46,7 @@ Four years on one MLOps platform, growing from software engineer to its core arc
 | [**3D head reconstruction**](https://pipowpi.github.io/projects/#head-reconstruction) | Replacing the FLAME head model in SMIRK with GNM, a denser model with 383 region-grouped expression controls, then fine-tuning on FEED | PyTorch | 🟢 4 of 7 milestones |
 | [**RISC-V CPU**](https://pipowpi.github.io/projects/#riscv) | A RISC-V processor for my graduate computer architecture course | SystemVerilog | 🟢 In progress |
 | [**VLM course project**](https://pipowpi.github.io/projects/#vlm) | An applied project for my graduate vision-language models course | PyTorch | 🟢 In progress |
-| [**Open RTX CI**](https://pipowpi.github.io/projects/#open-ci) | A public, from-scratch version of the pull-based CI design, built only from open-source tools | Kubernetes, KubeVirt, Python | 🟡 Planned |
+| [**My cats' way of life**](https://pipowpi.github.io/projects/#my-cats-way-of-life) | A home camera, object tracking and a local VLM that keep a daily diary of what my cats get up to, all running locally | Python, computer vision, local VLMs | 🟡 Planned |
 | [**pipowpi.github.io**](https://github.com/pipowpi/pipowpi.github.io) | My portfolio: React rendered to static HTML, with accessibility, speed and visual checks in CI and a resume compiled from LaTeX on every push | React, Tailwind, Playwright, LaTeX | ✅ Live |
 
 <details>
