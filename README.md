@@ -51,7 +51,7 @@ Four years on one MLOps platform, growing from software engineer to its core arc
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [**Real-time 3D face reconstruction**](https://pipowpi.github.io/projects/#head-reconstruction) | Replaced FLAME with Google's GNM inside SMIRK and trained a feed-forward encoder in two stages. 3D contact and Laplacian losses fixed uneven lips without flattening expressions, and inference stays real time | PyTorch, PyTorch3D, MediaPipe |
+| [**SMIRK with GNM**](https://pipowpi.github.io/projects/#head-reconstruction) | Replaced the FLAME head model in SMIRK, a pipeline that reconstructs faces from a single photo, with Google's denser and more expressive GNM head model, aiming for more accurate reconstruction of expressive faces | PyTorch, PyTorch3D, MediaPipe |
 | [**RISC-V CPU**](https://pipowpi.github.io/projects/#riscv) | A 64-bit, 2-wide superscalar RV64IMA processor with Sv48 virtual memory and caches, running compiled C programs in simulation | SystemVerilog, Verilator |
 | [**ShowMe-Bench**](https://pipowpi.github.io/projects/#vlm) | A benchmark for multi-image grounding and abstention in vision-language models, built with two teammates. I built the dataset: 400 requests across 100 product families | Python, VLMs |
 
